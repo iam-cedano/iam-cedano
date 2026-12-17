@@ -4,17 +4,21 @@
 
 ## 🛠️ Tech stack
 
-⚙️ **Backend:** PHP · Laravel · MySQL · Redis · REST APIs  
-🎨 **Frontend:** JavaScript · TypeScript · React  
-🖥️ **Scripting:** Bash · Python  
-🐳 **Tools:** Docker · Git · GitHub Actions · TDD
+⚙️ **Languages:** Python · PHP · Go · SQL · Javascript · Typescript · C · C++    
+⚙️ **Frameworks:** Laravel · FastAPI · Playwright · Puppeteer  
+⚙️ **Scripting:** Bash · Powershell
+⚙️ **Tools:** Docker · Git · GitHub Actions · TDD · Spec-Driven Development (SDD)
+⚙️ **AI:** Antigravity CLI
+
+Current learning Android Development 😉
 
 ## 📌 Featured projects
 
 | Project | What it is |
 |---|---|
 | 🛡️ [Fraude-Bot](https://github.com/Fraude-Bot) | Public platform to report scammers and organizations on internet. Made with PHP (Laravel) and Typescript/Javascript (React) |
-| ✈️ [RobotCasino](https://github.com/RobotCasino) | CLI program to automate strategies for Spribe Aviator. Made using Python (Pydoll) | 
+| 📱 [QuieroUnSMS](https://github.com/QuieroUnSMS) | Website where users can buy SMS for different applications (Python) | 
+| 🎲 [Cloudpayout](https://github.com/cloudpayout) | CLI program where users can launch Chromium instances to play Aviator or JetX (Golang) | 
 
 ## 📫 Let's connect
 
