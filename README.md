@@ -16,9 +16,9 @@ Current learning Android Development 😉
 
 | Project | What it is |
 |---|---|
-| <nobr>🛡️ [Fraude-Bot](https://github.com/Fraude-Bot)</nobr> | Public platform to report scammers and organizations on internet. Made with PHP (Laravel) and Typescript/Javascript (React) |
-| <nobr>📱 [QuieroUnSMS](https://github.com/QuieroUnSMS)</nobr> | Website where users can buy SMS for different applications (Python) |
-| <nobr>🎲 [Cloudpayout](https://github.com/cloudpayout)</nobr> | CLI program where users can launch Chromium instances to play Aviator or JetX (Golang) |
+| 🛡️&nbsp;[Fraude-Bot](https://github.com/Fraude-Bot) | Public platform to report scammers and organizations on internet. Made with PHP (Laravel) and Typescript/Javascript (React) |
+| 📱&nbsp;[QuieroUnSMS](https://github.com/QuieroUnSMS) | Website where users can buy SMS for different applications (Python) |
+| 🎲&nbsp;[Cloudpayout](https://github.com/cloudpayout) | CLI program where users can launch Chromium instances to play Aviator or JetX (Golang) |
 
 ## 📫 Let's connect
 
