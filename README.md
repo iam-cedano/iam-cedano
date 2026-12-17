@@ -1,6 +1,6 @@
 # Hi, I'm Oscar Cedano👋
 
-**Full-Stack Software Engineer at Grupo STI** in Mazatlán, Mexico 🇲🇽.
+**Software Engineer at Grupo STI** in Mazatlán, Mexico 🇲🇽.
 
 ## 🛠️ Tech stack
 
